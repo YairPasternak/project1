@@ -1,0 +1,92 @@
+body {
+  margin: 0;
+}
+.navbar {
+  background-color: #712cf9;
+  height: 60px;
+  align-items: center;
+  display: flex;
+  padding-left: 40px;
+}
+.navbar ul {
+  display: flex;
+  flex-direction: row;
+  margin: 0;
+}
+.navbar ul li {
+  list-style: none;
+  margin: 0 15px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 600;
+  padding: 8px 12px;
+  border-radius: 6px;
+}
+
+.navbar a:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.navbar .active a {
+  background-color: rgba(255, 255, 255, 0.35);
+}
+.main-content {
+  padding: 30px 50px;
+}
+.pageTitle {
+  animation: title-jump 5s linear infinite;
+}
+@keyframes title-jump {
+  0% {
+    transform: translateY(0);
+    animation-timing-function: cubic-bezier(
+      0.25,
+      0.46,
+      0.45,
+      0.94
+    ); /* easeOutQuad */
+  }
+  7.14% {
+    /* 200ms */
+    transform: translateY(-20px);
+    animation-timing-function: cubic-bezier(
+      0.55,
+      0.08,
+      0.68,
+      0.53
+    ); /* easeInQuad */
+  }
+  14.29% {
+    /* 400ms */
+    transform: translateY(0);
+    animation-timing-function: cubic-bezier(
+      0.25,
+      0.46,
+      0.45,
+      0.94
+    ); /* easeOutQuad */
+  }
+  21.43% {
+    /* 600ms */
+    transform: translateY(-20px);
+    animation-timing-function: cubic-bezier(
+      0.55,
+      0.08,
+      0.68,
+      0.53
+    ); /* easeInQuad */
+  }
+  28.57% {
+    /* 800ms */
+    transform: translateY(0);
+    animation-timing-function: linear;
+  }
+  100% {
+    /* rest on ground for ~2s */
+    transform: translateY(0);
+  }
+}

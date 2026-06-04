@@ -1,0 +1,59 @@
+body {
+  background-color: #c4c1b5;
+  display: flex;
+  justify-content: center;
+  align-items: start;
+  height: 100vh;
+}
+.header {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  margin-bottom: 20px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.register-form {
+  display: flex;
+  flex-direction: column;
+  width: 300px;
+  text-align: left;
+  background-color: white;
+  border-radius: 15px;
+  padding: 50px;
+}
+.register-form input:not([type="submit"]) {
+  margin-bottom: 10px;
+  padding: 8px;
+  font-size: 14px;
+  border-radius: 15px;
+  background: lightblue;
+  border: none;
+}
+.register-form label {
+  margin-bottom: 5px;
+  font-size: 14px;
+
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+label:has(+ input:required)::after {
+  content: "*";
+  color: red;
+  font-weight: bold;
+  margin-left: 2px;
+}
+.submit-button {
+  background-color: #4caf50;
+  color: white;
+  margin-top: 20px;
+  padding: 10px;
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+  font-size: 16px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+.non-member-link {
+  margin-top: 10px;
+  text-align: center;
+}

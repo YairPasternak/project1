@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Login</title>
+    <link rel="stylesheet" href="../styles/register.css" />
+  </head>
+  <body>
+    <div class="header">
+      <h1>Login Page</h1>
+      <form class="register-form" action="./HomePage.html" method="post">
+        <label for="username">Username:</label>
+        <input type="text" name="username" placeholder="username" required />
+        <label for="password">Password:</label>
+        <input
+          type="password"
+          name="password"
+          pattern="[A-Za-z0-9]+"
+          minlength="8"
+          title="Password must be at least 8 characters long and contain only letters and numbers."
+          required
+        />
+        <input class="submit-button" type="submit" value="Login" />
+        <a class="non-member-link" href="register.html"
+          >Don’t have an account? Register here</a
+        >
+      </form>
+    </div>
+  </body>
+</html>
